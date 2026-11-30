@@ -1,0 +1,12 @@
+{
+  "status": "conflict",
+  "branch": "updates/arctic-3.6.0",
+  "version": "3.6.0",
+  "upstream_commit": "ccbfbdc63c0861f7a2d5a4ade01700e154577015",
+  "conflicts": [
+    "1080i/Custom_1182_Dialog_Topmenu_Overlay.xml",
+    "1080i/Home.xml",
+    "1080i/Startup.xml"
+  ],
+  "message": "No upstream code merged. Resolve conflicts before building or publishing."
+}
