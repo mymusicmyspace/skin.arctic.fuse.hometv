@@ -1,0 +1,12 @@
+{
+  "status": "conflict",
+  "branch": "updates/arctic-3.7.7",
+  "version": "3.7.7",
+  "upstream_commit": "74d4d57d800e27222a7d77b1bd22608f0c0155ff",
+  "conflicts": [
+    "1080i/Custom_1182_Dialog_Topmenu_Overlay.xml",
+    "1080i/Home.xml",
+    "1080i/Startup.xml"
+  ],
+  "message": "No upstream code merged. Resolve conflicts before building or publishing."
+}
